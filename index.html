@@ -1,1 +1,170 @@
-<h1>Hello World Wide Web!</h1>
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8">
+    <title>Exercise 6: Banh Mi, menus, and layout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Open Sans", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        width: 960px;
+        margin: 0 auto;
+        padding: 20px;
+        color: #222;
+      }
+
+      h1,
+      h2 {
+        font-family: "Oswald", sans-serif;
+        font-weight: 500;
+        text-align: center;
+      }
+
+      #site-title {
+        font-size: 4em;
+        margin-top: 40px;
+        margin-bottom: 10px;
+      }
+
+      .hero-text {
+        font-size: 1.5em;
+        line-height: 1.4;
+        margin: 40px 60px;
+      }
+
+      nav {
+        font-family: "Raleway", sans-serif;
+        font-weight: 400;
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      nav li {
+        display: inline-block;
+        margin: 0 15px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #3f51b5;
+        font-size: 1.1em;
+        text-transform: uppercase;
+      }
+
+      nav a:hover {
+        color: #ff5722;
+        text-decoration: underline;
+      }
+
+      .menu-wrapper {
+        background-color: #b3d5b3;
+        padding: 40px;
+        border-radius: 5px;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+      }
+
+      .sandwich-card {
+        background-color: #ffffff;
+        text-align: center;
+      }
+
+      .sandwich-card img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .sandwich-card h2 {
+        font-size: 1.4em;
+        margin: 20px 0 10px 0;
+      }
+
+      .sandwich-card p {
+        font-size: 0.9em;
+        padding: 0 25px 30px 25px;
+        margin: 0;
+        line-height: 1.5;
+      }
+
+      footer {
+        background-color: #ffffff;
+        text-align: center;
+        padding: 20px 40px;
+        margin: 40px auto 20px auto;
+        width: 80%;
+        font-family: "Raleway", sans-serif;
+        font-size: 1.2em;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+
+    <h1 id="site-title">Greg’s Banh Mi</h1>
+
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <h1 class="hero-text">At Greg's Banh Mi, we're serving up the perfect marriage of French and Vietnamese culinary traditions—crispy-on-the-outside, pillowy-on-the-inside baguettes loaded with bold, fresh flavorus that'll make your taste buds sing.</h1>
+
+    <div class="menu-wrapper">
+
+      <div class="grid-container">
+
+        <div class="sandwich-card">
+          <img src="banh-mi.jpg" alt="Classic Pork Banh Mi">
+          <h2>Classic Pork Banh Mi</h2>
+          <p>Tender marinated pork topped with crisp pickled vegetables, fresh cilantro, and a smear of pâté on a perfectly crusty baguette. A traditional favorite that balances savory, sweet, and tangy flavors in every bite.</p>
+        </div>
+
+        <div class="sandwich-card">
+          <img src="banh-mi.jpg" alt="Lemongrass Chicken Banh Mi">
+          <h2>Lemongrass Chicken Banh Mi</h2>
+          <p>Grilled chicken marinated in fragrant lemongrass and garlic, paired with cucumber, jalapeños, and our house mayo. Light yet satisfying, this sandwich brings bright, aromatic flavors that'll transport you straight to Saigon.</p>
+        </div>
+
+        <div class="sandwich-card">
+          <img src="banh-mi.jpg" alt="Tofu Banh Mi">
+          <h2>Tofu Banh Mi</h2>
+          <p>Crispy pan-fried tofu glazed in sweet soy sauce, layered with daikon, carrots, and fresh herbs for a vegetarian delight. Proof that plant-based can be just as bold and craveable as any meat-filled sandwich.</p>
+        </div>
+
+        <div class="sandwich-card">
+          <img src="banh-mi.jpg" alt="Five-Spice Beef Banh Mi">
+          <h2>Five-Spice Beef Banh Mi</h2>
+          <p>Thinly sliced beef seared with aromatic five-spice blend and served with pickled vegetables and spicy Sriracha mayo. Rich, warming spices meet cool, crunchy toppings for an unforgettable flavor experience.</p>
+        </div>
+
+      </div>
+
+      <footer>Because life's too short for boring sandwiches. Greg's got you covered—one crispy baguette at a time.</footer>
+
+    </div>
+
+  </body>
+</html>
